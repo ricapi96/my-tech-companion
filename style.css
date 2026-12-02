@@ -711,3 +711,33 @@ h3 {
 .business-number {
   font-size: 2.5rem;
 }
+
+
+/* Personalized consultation section */
+
+.pricing-message {
+  max-width: 750px;
+  margin: 25px auto 0;
+  text-align: center;
+}
+
+.pricing-message p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.pricing-message h3 {
+  color: #2878b8;
+  font-size: 1.6rem;
+  margin: 25px 0 15px;
+}
+
+.pricing-message .consultation-note {
+  font-style: italic;
+  font-size: 1.05rem;
+}
+
+.pricing-message .btn {
+  margin-top: 15px;
+}

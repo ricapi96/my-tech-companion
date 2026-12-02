@@ -741,3 +741,31 @@ h3 {
 .pricing-message .btn {
   margin-top: 15px;
 }
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  font-size: 1.3rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.service-item .service-icon {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .services-list {
+    grid-template-columns: 1fr;
+  }
+}

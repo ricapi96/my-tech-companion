@@ -1,59 +1,65 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="My Tech Companion offers friendly, patient, in-home technology help, troubleshooting, and personalized lessons.">
-  <title>My Tech Companion | Technology Made Simple</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="My Tech Companion offers friendly, patient, in-home technology help, troubleshooting, and personalized lessons."
+    />
+    <title>My Tech Companion | Technology Made Simple</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="logo" href="#home">
+          <span class="logo-mark">MTC</span>
+          <span>My Tech Companion</span>
+        </a>
 
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="logo" href="#home">
-        <span class="logo-mark">MTC</span>
-        <span>My Tech Companion</span>
-      </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          ☰
+        </button>
 
-      <button class="menu-toggle" type="button"
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-        aria-controls="nav-links">
-        ☰
-      </button>
-
-      <div class="nav-links" id="nav-links">
-        <a href="#services">Services</a>
-        <a href="#pricing">Consultation</a>
-        <a href="#about">About</a>
-        <a href="#contact" class="nav-contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-content">
-        <span class="eyebrow">Friendly, Local Technology Assistance</span>
-        <h1>Technology should make life easier. Not harder.</h1>
-        <p>
-          Patient, personalized help with everyday technology.
-          From smartphones and computers to Wi-Fi and smart TVs,
-          My Tech Companion makes technology a little less frustrating.
-        </p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn btn-primary">Request an Appointment</a>
-          <a href="#services" class="btn btn-outline">Explore Services</a>
+        <div class="nav-links" id="nav-links">
+          <a href="#services">Services</a>
+          <a href="#pricing">Consultation</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="nav-contact">Contact</a>
         </div>
-        <p class="hero-note">Free 15-minute phone consultations available!</p>
-      </div>
-    </section>
+      </nav>
+    </header>
 
-    <!-- <section class="section" id="services">
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <span class="eyebrow">Friendly, Local Technology Assistance</span>
+          <h1>Technology should make life easier. Not harder.</h1>
+          <p>
+            Patient, personalized help with everyday technology. From
+            smartphones and computers to Wi-Fi and smart TVs, My Tech Companion
+            makes technology a little less frustrating.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary"
+              >Request an Appointment</a
+            >
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+          <p class="hero-note">Free 15-minute phone consultations available!</p>
+        </div>
+      </section>
+
+      <!-- <section class="section" id="services">
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow">How We Can Help</span>
@@ -113,207 +119,180 @@
       </div>
     </section> -->
 
-  
-<section class="section" id="services">
-  <div class="container">
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Our Services</span>
+            <h2>How We Can Help</h2>
+            <p>Friendly, patient help with everyday technology.</p>
+          </div>
 
-    <div class="section-heading">
-      <span class="eyebrow">Our Services</span>
-      <h2>How We Can Help</h2>
-      <p>
-        Friendly, patient help with everyday technology.
-      </p>
-    </div>
+          <div class="services-list">
+            <div class="service-item">
+              <span class="service-icon">📱</span>
+              <span>Phones & Tablets</span>
+            </div>
 
-    <div class="services-list">
+            <div class="service-item">
+              <span class="service-icon">💻</span>
+              <span>Computers & Laptops</span>
+            </div>
 
-      <div class="service-item">
-        <span class="service-icon">📱</span>
-        <span>Phones & Tablets</span>
-      </div>
+            <div class="service-item">
+              <span class="service-icon">📶</span>
+              <span>Wi-Fi & Internet</span>
+            </div>
 
-      <div class="service-item">
-        <span class="service-icon">💻</span>
-        <span>Computers & Laptops</span>
-      </div>
+            <div class="service-item">
+              <span class="service-icon">📺</span>
+              <span>Smart TVs & Streaming</span>
+            </div>
 
-      <div class="service-item">
-        <span class="service-icon">📶</span>
-        <span>Wi-Fi & Internet</span>
-      </div>
+            <div class="service-item">
+              <span class="service-icon">✉️</span>
+              <span>Email & Accounts</span>
+            </div>
 
-      <div class="service-item">
-        <span class="service-icon">📺</span>
-        <span>Smart TVs & Streaming</span>
-      </div>
+            <div class="service-item">
+              <span class="service-icon">🖨️</span>
+              <span>Printers & Devices</span>
+            </div>
 
-      <div class="service-item">
-        <span class="service-icon">✉️</span>
-        <span>Email & Accounts</span>
-      </div>
+            <div class="service-item">
+              <span class="service-icon">🎓</span>
+              <span>Technology Lessons</span>
+            </div>
 
-      <div class="service-item">
-        <span class="service-icon">🖨️</span>
-        <span>Printers & Devices</span>
-      </div>
-
-      <div class="service-item">
-        <span class="service-icon">🎓</span>
-        <span>Technology Lessons</span>
-      </div>
-
-      <div class="service-item">
-        <span class="service-icon">🔧</span>
-        <span>General Tech Assistance</span>
-      </div>
-
-    </div>
-  </div>
-</section>
-  
-
-    
-<section class="section pricing-section" id="pricing">
-  <div class="container">
-    <div class="section-heading">
-      <span class="eyebrow">Personalized Assistance</span>
-      <h2>No Problem Too Small!</h2>
-    </div>
-
-    <div class="pricing-message">
-      <p>
-        Every situation is different, and so is the help
-        you may need. Whether it's a quick question or
-        something that requires a little more time,
-        I'm happy to help.
-      </p>
-
-      <h3>Free 15-Minute Phone Consultation</h3>
-
-      <p>
-        We'll discuss your needs and pricing during
-        your consultation, so you'll know what to
-        expect before getting started.
-      </p>
-
-      <p class="consultation-note">
-        No pressure. No judgment. No obligation.
-      </p>
-
-      <a href="#contact" class="btn btn-primary">
-        Let's Talk!
-      </a>
-    </div>
-  </div>
-</section>
-
-
-    <section class="section about-section" id="about">
-      <div class="container about-layout">
-        <div class="about-visual">
-          <span class="about-initials">MTC</span>
-          <p>Helping people feel confident with technology.</p>
-        </div>
-
-        <div class="about-copy">
-          <span class="eyebrow">A More Personal Approach</span>
-          <h2>Real help from a real person.</h2>
-          <p>
-            Technology changes quickly, and keeping up isn't always easy.
-            My Tech Companion was created to make everyday technology
-            more approachable, especially for people who appreciate
-            a little extra time, patience, and personal attention.
-          </p>
-          <p>
-            Whether you need a problem solved or simply want someone
-            to show you how something works, you'll receive friendly
-            assistance without feeling rushed or overwhelmed.
-          </p>
-          <a href="#contact" class="text-link">Let's get connected →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container contact-layout">
-        <div>
-          <span class="eyebrow">Let's Talk</span>
-          <h2>Need a little help with technology?</h2>
-          <p>
-  Tell me what you need help with. We'll start with a
-  friendly conversation and figure out the next step.
-</p>
-          <div class="contact-highlight">
-            <strong>Free 15-minute phone consultation</strong>
-            <p>Questions are always welcome!</p>
+            <div class="service-item">
+              <span class="service-icon">🔧</span>
+              <span>General Tech Assistance</span>
+            </div>
           </div>
         </div>
+      </section>
 
-        
+      <section class="section pricing-section" id="pricing">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Personalized Assistance</span>
+            <h2>No Problem Too Small!</h2>
+          </div>
 
-<div class="contact-form">
-  <h3>Request an Appointment</h3>
+          <div class="pricing-message">
+            <p>
+              Every situation is different, and so is the help you may need.
+              Whether it's a quick question or something that requires a little
+              more time, I'm happy to help.
+            </p>
 
-  <p>
-  Fill out my short appointment request form,
-  and I'll contact you to discuss your needs
-  and scheduling.
-</p>
+            <h3>Free 15-Minute Phone Consultation</h3>
 
-  <a
-    href="https://docs.google.com/forms/d/e/1FAIpQLSdO4p1oPpmltdcMod2vb3pUfIj8BSAx_v7mpLkTy3XP0C5myA/viewform"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="btn btn-primary"
-  >
-    Request an Appointment
-  </a>
+            <p>
+              We'll discuss your needs and pricing during your consultation, so
+              you'll know what to expect before getting started.
+            </p>
 
-  <p class="form-note">
-    No payment or commitment required.
-  </p>
+            <p class="consultation-note">
+              No pressure. No judgment. No obligation.
+            </p>
 
-  <div class="phone-contact">
-    <h3>Prefer to Call or Text?</h3>
+            <a href="#contact" class="btn btn-primary"> Let's Talk! </a>
+          </div>
+        </div>
+      </section>
 
-    <p class="business-number">
-      (478) 227-2170
-    </p>
+      <section class="section about-section" id="about">
+        <div class="container about-layout">
+          <div class="about-visual">
+            <span class="about-initials">MTC</span>
+            <p>Helping people feel confident with technology.</p>
+          </div>
 
-    <div class="phone-buttons">
-      <a href="tel:+14782272170" class="btn btn-primary">
-        Call Me
-      </a>
+          <div class="about-copy">
+            <span class="eyebrow">A More Personal Approach</span>
+            <h2>Real help from a real person.</h2>
+            <p>
+              Technology changes quickly, and keeping up isn't always easy. My
+              Tech Companion was created to make everyday technology more
+              approachable, especially for people who appreciate a little extra
+              time, patience, and personal attention.
+            </p>
+            <p>
+              Whether you need a problem solved or simply want someone to show
+              you how something works, you'll receive friendly assistance
+              without feeling rushed or overwhelmed.
+            </p>
+            <a href="#contact" class="text-link">Let's get connected →</a>
+          </div>
+        </div>
+      </section>
 
-      <a href="sms:+14782272170" class="btn btn-outline">
-        Text Me
-      </a>
-    </div>
-  </div>
-</div>
+      <section class="section contact-section" id="contact">
+        <div class="container contact-layout">
+          <div>
+            <span class="eyebrow">Let's Talk</span>
+            <h2>Need a little help with technology?</h2>
+            <p>
+              Tell me what you need help with. We'll start with a friendly
+              conversation and figure out the next step.
+            </p>
+            <div class="contact-highlight">
+              <strong>Free 15-minute phone consultation</strong>
+              <p>Questions are always welcome!</p>
+            </div>
+          </div>
 
+          <div class="contact-form">
+            <h3>Request an Appointment</h3>
 
+            <p>
+              Fill out my short appointment request form, and I'll contact you
+              to discuss your needs and scheduling.
+            </p>
+
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdO4p1oPpmltdcMod2vb3pUfIj8BSAx_v7mpLkTy3XP0C5myA/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Request an Appointment
+            </a>
+
+            <p class="form-note">No payment or commitment required.</p>
+
+            <div class="phone-contact">
+              <h3>Prefer to Call or Text?</h3>
+
+              <p class="business-number">(478) 227-2170</p>
+
+              <div class="phone-buttons">
+                <a href="tel:+14782272170" class="btn btn-primary"> Call Me </a>
+
+                <a href="sms:+14782272170" class="btn btn-outline"> Text Me </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <strong>My Tech Companion</strong>
+          <p>Friendly, Patient & Personalized Tech Assistance</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Back to Top</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="copyright">
+          &copy; <span id="year">2026</span> My Tech Companion. All rights
+          reserved.
+        </p>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <div>
-        <strong>My Tech Companion</strong>
-        <p>Friendly, Patient & Personalized Tech Assistance</p>
-      </div>
-      <div class="footer-links">
-        <a href="#home">Back to Top</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <p class="copyright">
-        &copy; <span id="year">2026</span> My Tech Companion.
-        All rights reserved.
-      </p>
-    </div>
-  </footer>
-
-</body>
+    </footer>
+  </body>
 </html>
